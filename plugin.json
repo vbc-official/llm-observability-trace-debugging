@@ -1,0 +1,17 @@
+{
+  "name": "llm-observability-trace-debugging",
+  "displayName": "Tracing Multi-Step Agent Runs, Token Spend, and Tool Failures (Theo dõi Trace Agent đa bước, chi phí Token và lỗi gọi Tool)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-observability-trace-debugging",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tracing Multi-Step Agent Runs, Token Spend, and Tool Failures | Theo dõi Trace Agent đa bước, chi phí Token và lỗi gọi Tool - Gắn đo lường cho ứng dụng LLM và agent đa bước bằng trace",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-observability-trace-debugging (Theo dõi Trace Agent đa bước, chi phí Token và lỗi gọi Tool) to my current task",
+    "Validate inputs and checklist for llm-observability-trace-debugging"
+  ]
+}
